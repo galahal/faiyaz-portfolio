@@ -5,7 +5,7 @@ import App from "./App";
 import "./index.css";
 
 function ThemeWrapper() {
-  const [dark, setDark] = useState(true);
+  const [dark, setDark] = useState(() => localStorage.theme === 'dark');
 
   return (
     <BrowserRouter>

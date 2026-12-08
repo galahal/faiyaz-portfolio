@@ -5,7 +5,7 @@ export default function Blogs() {
       venue: "ACM CHI 2026",
       status: "Accepted & Published",
       period: "Sep 2025 – Apr 2026",
-      doi: "http://hdl.handle.net/10361/26608",
+      doi: "https://doi.org/10.1145/3772318.3791250",
       description:
         "An extended and publication-ready version of my thesis with refined framing, clearer methods, and strengthened contributions.",
       contributions: [
@@ -22,7 +22,7 @@ export default function Blogs() {
       status: "Completed",
       period: "Oct 2024 – Jun 2025",
       doi: null,
-      thesisLink: "/Resume_Faiyaz_Morshed_Khan.pdf", // replace with actual thesis PDF path if separate
+      thesisLink: "https://hdl.handle.net/10361/26608", // replace with actual thesis PDF path if separate
       civixImage: "/Projects/civix-ui.png",
       description:
         "Comprehensive mixed-methods research on Bangladesh's e-government platforms, developing standardized design solutions to improve digital accessibility and usability for citizens with limited technical skills.",
@@ -45,7 +45,7 @@ export default function Blogs() {
           <span className="text-xs font-semibold uppercase tracking-widest text-purple-500 mb-2 block">
             Research & Writing
           </span>
-          <h1 className="text-4xl md:text-5xl font-bold mb-4">Blogs & Research</h1>
+          <h1 className="text-4xl md:text-5xl font-bold mb-4">Research</h1>
           <p className="text-gray-500 dark:text-gray-400 max-w-2xl text-lg leading-relaxed">
             My published research work in HCI and ICT4D, exploring digital inclusion
             and e-government accessibility in Bangladesh.

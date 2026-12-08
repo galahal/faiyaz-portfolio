@@ -8,7 +8,7 @@ export default function Footer() {
     { label: "Home",     path: "/" },
     { label: "About",    path: "/about" },
     { label: "Projects", path: "/projects" },
-    { label: "Blogs",    path: "/blogs" },
+    { label: "Research",    path: "/blogs" },
     { label: "Contact",  path: "/contact" },
   ];
 

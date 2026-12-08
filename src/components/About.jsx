@@ -363,7 +363,7 @@ export default function About() {
 
         {/* Download CV */}
         <div className="flex justify-center pt-4">
-          <a href="/Resume_Faiyaz_Morshed_Khan.pdf" download="Resume_Faiyaz_Morshed_Khan.pdf"
+          <a href="/Faiyaz_Morshed_Khan_CV.pdf" download="Faiyaz_Morshed_Khan_CV.pdf"
             className="inline-flex items-center gap-2.5 px-8 py-3.5 rounded-full
                        bg-purple-600 hover:bg-purple-700 text-white font-medium
                        transition-all duration-200 shadow-lg shadow-purple-500/25
