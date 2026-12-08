@@ -1,10 +1,14 @@
 export function Publication({ showResearchDetails = false }) {
   return (
-    <section className="entry"><small>Published research<br/>ACM CHI ’26</small><div>
+    <section className="entry"><h2>Published research</h2><div>
       <h2><a href="https://doi.org/10.1145/3772318.3791250">The Digital Democracy Paradox: When Usability and Literacy Barriers Undermine Inclusive E-Government</a></h2>
       <p>Sabbir Bin Abdul Latif, Shreya Biswas, <strong>Faiyaz Morshed Khan</strong> (corresponding author), Susmita Biswas, Sultan Mehedi Masud, Anika Priodorshinee Mrittika, and Jannatun Noor.</p>
+      <p className="text-base">
+        <strong>Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems (CHI '26)</strong>
+        {" · Conference · "}
+        <a className="whitespace-nowrap font-semibold" href="https://portal.core.edu.au/conf-ranks/1053/" target="_blank" rel="noopener noreferrer">[CORE A*]</a>
+      </p>
       {showResearchDetails ? <>
-      <p><em>Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems, ACM.</em></p>
       <p>We studied four public services in Bangladesh: e-Passport, BRTA, National ID and Bangladesh Railway eSheba. Across 293 survey responses, higher digital literacy was associated with greater independence. Interviews with 19 mediators and 9 administrators, alongside a heuristic evaluation of the portals, helped explain how complex forms, unclear errors and unreliable servers made tasks harder to complete.</p>
       <p>Our Literacy-Adaptive Usability Framework (LAUF) connects three design priorities: adapting interfaces to different skill levels, supporting people who need assistance and keeping services usable when infrastructure fails.</p>
       <p>We illustrated the framework with <strong><a className="underline underline-offset-4" href="https://civix-ui.vercel.app/" target="_blank" rel="noopener noreferrer">Civix UI</a></strong>, a bilingual interface prototype reviewed by experts. We also proposed <strong>One-Stop Digital Service Centers</strong> where verified helpers could assist applicants with clear fees, limited permissions and a record of each submission.</p>

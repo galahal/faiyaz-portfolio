@@ -72,7 +72,8 @@ export default function Hero(){
       <h2>Research interests</h2>
       <div>
         <p><strong>Digital accessibility.</strong> I’m interested in how language, limited bandwidth and confidence with technology shape access to public services in Bangladesh.</p>
-        <p><strong>Human-centered AI.</strong> I’m interested in how large language models can tailor explanations to a person’s needs. In healthcare and well-being, I’m particularly interested in how people judge when to trust an AI-generated answer and when to seek human advice.</p>
+        <p><strong>Human-centered AI and large language models (LLMs).</strong> I’m interested in how LLMs can adapt explanations to a person’s needs. In healthcare and well-being, I’m curious about how people decide when to trust an AI-generated answer and when to seek human advice.</p>
+        <p><strong>Agentic AI.</strong> I’m interested in how people can guide and supervise AI agents that act on their behalf. For example, an agent could help fill out a public service application while letting the applicant review and correct each step before submission.</p>
       </div>
     </section>
     <section className="entry">
