@@ -33,8 +33,8 @@ export default function Hero(){
       <div>
       <h1>Faiyaz Morshed Khan</h1>
       <p>I’m a human–computer interaction (HCI) researcher based in Dhaka, Bangladesh. I study who can use online public services independently, who relies on assistance, and how the design of those services shapes both experiences.</p>
-      <p>I earned my B.Sc. in Computer Science and Engineering from BRAC University in 2025. For my undergraduate thesis, I studied how people with limited digital literacy navigate government websites in Bangladesh. In <strong>E-Passport Reimagined</strong>, I reorganized the application form to make it easier to enter personal information.</p>
-      <p>I also build software, and I like to bring research questions into the interfaces I design. One question that interests me is how AI can explain an unfamiliar task in language that makes sense to the person doing it.</p>
+      <p>I earned my B.Sc. in Computer Science and Engineering from BRAC University in 2025. For my undergraduate thesis, I studied how people with limited digital literacy navigate government websites in Bangladesh. In E-Passport Reimagined, I reorganized the application form to make it easier to enter personal information.</p>
+      <p>I also build software, and I like to bring research questions into the interfaces I design. One question that interests me is how AI can explain an unfamiliar task in language that makes sense to the person doing it. I hope to pursue a PhD in HCI and human-centered AI.</p>
       <div className="refs">
         <a href="/Faiyaz_Morshed_Khan_CV.pdf" download>
           <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>

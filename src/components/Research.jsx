@@ -30,7 +30,7 @@ export default function Research() {
         <p>These bilingual components demonstrate how a public service can offer simpler forms, larger controls and language switching on low-bandwidth connections. We assessed the prototype through heuristic review and expert feedback. Its effects on task completion in everyday use remain untested.</p>
         <img className="prototype" src="/Projects/civix-ui.png" alt="Civix UI component library" loading="lazy"/>
         <h3><a href="https://epassport-reimagined.vercel.app/register">E-Passport Reimagined ↗</a></h3>
-        <p>This separate prototype explores a different sequence for entering personal information during a passport application.</p>
+        <p>I rearranged the questions on the passport application form so applicants could enter related details together.</p>
       </div>
     </section>
     <section className="entry">

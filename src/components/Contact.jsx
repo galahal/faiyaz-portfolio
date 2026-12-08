@@ -144,13 +144,9 @@ export default function Contact() {
 
         {/* Header */}
         <div className="mb-14">
-          <span className="text-xs font-semibold uppercase tracking-widest text-sky-500 mb-2 block">
-            Let's connect
-          </span>
           <h1 className="text-4xl md:text-5xl font-bold mb-4">Contact</h1>
           <p className="text-gray-500 dark:text-gray-400 max-w-2xl text-lg leading-relaxed">
-            Whether you have a project in mind, a research collaboration, or just want to say hi —
-            I'd love to hear from you.
+            If you have a question about my research or an idea for a project we could work on together, email me or use the form below.
           </p>
         </div>
 
@@ -271,7 +267,7 @@ export default function Contact() {
                   </label>
                   <textarea
                     name="message" value={form.message} onChange={handleChange} required rows={5}
-                    placeholder="Tell me about your project, research collaboration, or just say hi!"
+                    placeholder="What would you like to discuss?"
                     className={`${inputClass} resize-none`}
                   />
                 </div>

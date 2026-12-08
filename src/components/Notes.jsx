@@ -6,7 +6,7 @@ const photos = [
   [1,"Together at the CHI sign","Our group at CCIB Barcelona, the venue for CHI 2026."],
   [0,"My turn at the sign","I had to get one on my own, too."],
   [4,"HCI/ICTD researchers from Bangladesh","A group selfie with fellow researchers in Barcelona."],
-  [2,"A view from the stands","One last frame from outside the conference. In a Barça shirt, looking out over the pitch in Barcelona."]
+  [2,"A view from the stands","A break from CHI and a chance to wear my Barça shirt in Barcelona."]
 ];
 const src = id => '/images/barcelona-26/'+id+'.webp';
 
@@ -19,7 +19,7 @@ const stories = [
     body:"My final year brought two parts of my degree together. I was building web interfaces and studying what happens when people try to use them to access public services."},
   {slug:"thesis", date:"June 2025", title:"Completing my undergraduate thesis", image:"/images/thesis-photo.jpg",
     intro:"My thesis explored how people with limited digital literacy navigate government websites in Bangladesh.",
-    body:"One way I explored the problem was to redesign the passport application form. I looked at the order of the questions and how applicants enter information, then built a prototype to show a different flow."}
+    body:"I took the passport application form apart, question by question, and built a prototype to try a different order."}
 ];
 
 export default function Notes(){

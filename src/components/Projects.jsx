@@ -20,7 +20,7 @@ const projects = [
     stack: ["React", "Node.js", "Express", "MongoDB", "Figma"],
     category: "Full Stack",
     description:
-      "A web-based emergency pharmacy platform helping users locate nearby pharmacies and access real-time medicine availability.",
+      "MediHelp lets people find nearby pharmacies and check whether a medicine is in stock.",
     bullets: [
       "Designed intuitive UI/UX prototypes in Figma and built responsive frontend with React.",
       "Built REST APIs and backend services using Node.js and Express.",
@@ -35,7 +35,7 @@ const projects = [
     stack: ["Python", "OpenGL", "GLUT"],
     category: "Graphics",
     description:
-      "An interactive 2D puzzle-adventure game built using OpenGL with custom graphics algorithms and real-time rendering.",
+      "A 2D puzzle game with graphics I programmed in OpenGL.",
     bullets: [
       "Implemented Midpoint Line and Circle Drawing algorithms for precise graphical rendering.",
       "Expanded level-based gameplay logic for enhanced engagement.",
@@ -49,7 +49,7 @@ const projects = [
     stack: ["Assembly Language", "x86 Architecture", "EMU8086"],
     category: "Systems",
     description:
-      "A simulated banking system demonstrating low-level hardware control and secure transaction processing using Assembly Language.",
+      "A mobile banking simulation written in assembly language.",
     bullets: [
       "Applied register manipulation, memory addressing, and branching logic in x86 architecture.",
       "Simulated transaction validation and error handling mechanisms.",
@@ -64,7 +64,7 @@ const projects = [
     stack: ["SQL", "PHP", "HTML", "CSS", "JavaScript"],
     category: "Web",
     description:
-      "A database-driven web application for managing books, users, and transactions with secure and optimized backend operations.",
+      "A web app for managing a library’s catalog, members and borrowing records.",
     bullets: [
       "Created relational database schema with optimized SQL queries ensuring data integrity.",
       "Improved efficiency of record management compared to manual systems.",
@@ -78,7 +78,7 @@ const projects = [
     stack: ["STM32", "Arduino", "Bluetooth", "Embedded C"],
     category: "Embedded",
     description:
-      "A dual-axis solar tracking and safety monitoring embedded system integrating multiple sensors for real-time environmental analysis and automated control.",
+      "The tracker uses sensor readings to adjust a solar panel along two axes.",
     bullets: [
       "Initiated LDR-based servo motor control for automatic dual-axis solar panel alignment.",
       "Enabled wireless communication and alerts using Bluetooth module.",
@@ -93,7 +93,7 @@ const projects = [
     stack: ["MOSFET", "Comparator Circuit", "Electronics"],
     category: "Hardware",
     description:
-      "An automated water level monitoring system designed to prevent overflow and optimize pump control using cost-effective electronic components.",
+      "The controller monitors the water level and switches the pump off before the tank overflows.",
     bullets: [
       "Built comparator and MOSFET-based switching circuit for automatic pump activation.",
       "Reduced water wastage through an efficient and reliable tank monitoring system.",
@@ -149,8 +149,7 @@ export default function Projects() {
           </span>
           <h1 className="text-4xl md:text-5xl font-bold mb-4">Projects</h1>
           <p className="text-gray-500 dark:text-gray-400 max-w-2xl text-lg leading-relaxed">
-            A collection of projects ranging from full-stack web apps and embedded systems
-            to graphics programming and low-level assembly.
+            I’ve built web apps, programmed a puzzle game in OpenGL and worked with sensors to control a solar tracker and a water pump.
           </p>
         </div>
 
