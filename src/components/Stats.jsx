@@ -1,7 +1,7 @@
 import { useState, useEffect, useCallback } from "react";
 
 // ── Tiny bar chart component ──────────────────────────────────────────────────
-function BarChart({ data, color = "bg-purple-500" }) {
+function BarChart({ data, color = "bg-sky-500" }) {
   const entries = Object.entries(data).sort((a, b) => b[1] - a[1]);
   const max = Math.max(...entries.map(([, v]) => v), 1);
   return (
@@ -135,7 +135,7 @@ export default function Stats() {
                          border border-gray-200 dark:border-white/10
                          bg-white dark:bg-white/5 text-gray-900 dark:text-white
                          placeholder-gray-400 focus:outline-none
-                         focus:border-purple-500 transition-colors"
+                         focus:border-sky-500 transition-colors"
             />
             {authError && (
               <p className="text-sm text-red-500 text-center">{authError}</p>
@@ -143,7 +143,7 @@ export default function Stats() {
             <button
               type="submit"
               disabled={loading || !password}
-              className="px-6 py-3 rounded-full bg-purple-600 hover:bg-purple-700
+              className="px-6 py-3 rounded-full bg-sky-600 hover:bg-sky-700
                          text-white font-medium transition-all disabled:opacity-50"
             >
               {loading ? "Checking..." : "Enter"}
@@ -158,7 +158,7 @@ export default function Stats() {
     return (
       <div className="min-h-screen flex items-center justify-center pt-24">
         <div className="flex flex-col items-center gap-3">
-          <svg className="w-8 h-8 animate-spin text-purple-500" fill="none" viewBox="0 0 24 24">
+          <svg className="w-8 h-8 animate-spin text-sky-500" fill="none" viewBox="0 0 24 24">
             <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"/>
             <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"/>
           </svg>
@@ -201,13 +201,13 @@ export default function Stats() {
   const tabs = ["overview", "visitors", "contacts"];
 
   return (
-    <div className="min-h-screen pt-28 pb-20 px-6">
+    <div className="academic-page">
       <div className="max-w-6xl mx-auto">
 
         {/* Header */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-10">
           <div>
-            <span className="text-xs font-semibold uppercase tracking-widest text-purple-500 mb-1 block">
+            <span className="text-xs font-semibold uppercase tracking-widest text-sky-500 mb-1 block">
               Private
             </span>
             <h1 className="text-3xl font-bold text-gray-900 dark:text-white">Stats Dashboard</h1>
@@ -218,7 +218,7 @@ export default function Stats() {
               className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm
                          border border-gray-200 dark:border-white/10
                          text-gray-600 dark:text-gray-400
-                         hover:border-purple-500 hover:text-purple-500 transition-all"
+                         hover:border-sky-500 hover:text-sky-500 transition-all"
             >
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2}
@@ -263,8 +263,8 @@ export default function Stats() {
               className={`px-4 py-2.5 text-sm font-medium capitalize transition-all
                 border-b-2 -mb-px
                 ${activeTab === t
-                  ? "border-purple-500 text-purple-500"
-                  : "border-transparent text-gray-500 dark:text-gray-400 hover:text-purple-500"
+                  ? "border-sky-500 text-sky-500"
+                  : "border-transparent text-gray-500 dark:text-gray-400 hover:text-sky-500"
                 }`}
             >
               {t}
@@ -287,19 +287,19 @@ export default function Stats() {
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               <div className="p-6 rounded-2xl border border-gray-200 dark:border-white/10 bg-gray-50/50 dark:bg-white/5">
                 <h2 className="text-sm font-semibold uppercase tracking-widest text-gray-400 mb-4">Browser</h2>
-                <BarChart data={visitors.browserCount} color="bg-purple-500" />
+                <BarChart data={visitors.browserCount} color="bg-sky-500" />
               </div>
               <div className="p-6 rounded-2xl border border-gray-200 dark:border-white/10 bg-gray-50/50 dark:bg-white/5">
                 <h2 className="text-sm font-semibold uppercase tracking-widest text-gray-400 mb-4">Operating System</h2>
-                <BarChart data={visitors.osCount} color="bg-violet-500" />
+                <BarChart data={visitors.osCount} color="bg-sky-500" />
               </div>
               <div className="p-6 rounded-2xl border border-gray-200 dark:border-white/10 bg-gray-50/50 dark:bg-white/5">
                 <h2 className="text-sm font-semibold uppercase tracking-widest text-gray-400 mb-4">Device</h2>
-                <BarChart data={visitors.deviceCount} color="bg-indigo-500" />
+                <BarChart data={visitors.deviceCount} color="bg-sky-500" />
               </div>
               <div className="p-6 rounded-2xl border border-gray-200 dark:border-white/10 bg-gray-50/50 dark:bg-white/5">
                 <h2 className="text-sm font-semibold uppercase tracking-widest text-gray-400 mb-4">Country</h2>
-                <BarChart data={visitors.countryCount} color="bg-pink-500" />
+                <BarChart data={visitors.countryCount} color="bg-sky-500" />
               </div>
               <div className="p-6 rounded-2xl border border-gray-200 dark:border-white/10 bg-gray-50/50 dark:bg-white/5">
                 <h2 className="text-sm font-semibold uppercase tracking-widest text-gray-400 mb-4">Top Pages</h2>
@@ -325,7 +325,7 @@ export default function Stats() {
                     setUniqueOnly(e.target.checked);
                     setVisitorPage(1); // reset pagination when toggled
                   }}
-                  className="accent-purple-600"
+                  className="accent-sky-600"
                 />
                 Show unique IPs only
               </label>
@@ -363,7 +363,7 @@ export default function Stats() {
                         <td className="px-4 py-3 text-gray-600 dark:text-gray-400">{v.browser}</td>
                         <td className="px-4 py-3 text-gray-600 dark:text-gray-400">{v.os}</td>
                         <td className="px-4 py-3 text-gray-600 dark:text-gray-400">{v.device}</td>
-                        <td className="px-4 py-3 text-purple-500 font-mono text-xs">{v.page}</td>
+                        <td className="px-4 py-3 text-sky-500 font-mono text-xs">{v.page}</td>
                         <td className="px-4 py-3 text-gray-400 text-xs max-w-[120px] truncate">
                           {v.referrer || "—"}
                         </td>
@@ -385,13 +385,13 @@ export default function Stats() {
                     onClick={() => setVisitorPage((p) => Math.max(1, p - 1))}
                     disabled={visitorPage === 1}
                     className="px-3 py-1.5 text-xs rounded-lg border border-gray-200 dark:border-white/10
-                               disabled:opacity-40 hover:border-purple-500 hover:text-purple-500 transition-all"
+                               disabled:opacity-40 hover:border-sky-500 hover:text-sky-500 transition-all"
                   >← Prev</button>
                   <button
                     onClick={() => setVisitorPage((p) => Math.min(vPages, p + 1))}
                     disabled={visitorPage === vPages}
                     className="px-3 py-1.5 text-xs rounded-lg border border-gray-200 dark:border-white/10
-                               disabled:opacity-40 hover:border-purple-500 hover:text-purple-500 transition-all"
+                               disabled:opacity-40 hover:border-sky-500 hover:text-sky-500 transition-all"
                   >Next →</button>
                 </div>
               </div>
@@ -420,7 +420,7 @@ export default function Stats() {
                     </div>
                     {!c.anonymous && (
                       <a href={`mailto:${c.email}`}
-                        className="text-xs text-purple-500 hover:underline">{c.email}</a>
+                        className="text-xs text-sky-500 hover:underline">{c.email}</a>
                     )}
                   </div>
                   <div className="text-right">
@@ -438,7 +438,7 @@ export default function Stats() {
                 {c.message.length > 120 && (
                   <button
                     onClick={() => setExpandedMsg(expandedMsg === String(c.id) ? null : String(c.id))}
-                    className="text-xs text-purple-500 hover:underline mt-1"
+                    className="text-xs text-sky-500 hover:underline mt-1"
                   >
                     {expandedMsg === String(c.id) ? "Show less" : "Read more"}
                   </button>
@@ -455,13 +455,13 @@ export default function Stats() {
                     onClick={() => setContactPage((p) => Math.max(1, p - 1))}
                     disabled={contactPage === 1}
                     className="px-3 py-1.5 text-xs rounded-lg border border-gray-200 dark:border-white/10
-                               disabled:opacity-40 hover:border-purple-500 hover:text-purple-500 transition-all"
+                               disabled:opacity-40 hover:border-sky-500 hover:text-sky-500 transition-all"
                   >← Prev</button>
                   <button
                     onClick={() => setContactPage((p) => Math.min(cPages, p + 1))}
                     disabled={contactPage === cPages}
                     className="px-3 py-1.5 text-xs rounded-lg border border-gray-200 dark:border-white/10
-                               disabled:opacity-40 hover:border-purple-500 hover:text-purple-500 transition-all"
+                               disabled:opacity-40 hover:border-sky-500 hover:text-sky-500 transition-all"
                   >Next →</button>
                 </div>
               </div>

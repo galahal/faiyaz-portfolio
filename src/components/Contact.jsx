@@ -98,7 +98,7 @@ export default function Contact() {
     border border-gray-200 dark:border-white/10
     bg-white dark:bg-white/5 text-gray-900 dark:text-white
     placeholder-gray-400 dark:placeholder-gray-500
-    focus:outline-none focus:border-purple-500 dark:focus:border-purple-400 transition-colors`;
+    focus:outline-none focus:border-sky-500 dark:focus:border-sky-400 transition-colors`;
 
   const contactInfo = [
     {
@@ -112,7 +112,7 @@ export default function Contact() {
       icon: <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>,
     },
     {
-      label: "Location", value: "Mohammadpur, Dhaka, Bangladesh",
+      label: "Location", value: "Dhaka, Bangladesh",
       href: null,
       icon: <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>,
     },
@@ -124,9 +124,10 @@ export default function Contact() {
   ];
 
   const researchProfiles = [
-    { label: "ResearchGate", href: "#" },
-    { label: "ORCiD",        href: "#" },
-    { label: "ACM DL",       href: "https://doi.org/10.1145/3772318.3791250" },
+    { label: "Google Scholar", href: "https://scholar.google.com/citations?user=KzDyD5kAAAAJ&hl=en&oi=ao" },
+    { label: "ResearchGate", href: "https://www.researchgate.net/profile/Faiyaz-Khan-6" },
+    { label: "ORCID", href: "https://orcid.org/0009-0005-8167-043X" },
+    { label: "CHI 2026 paper",       href: "https://doi.org/10.1145/3772318.3791250" },
   ];
 
   const fileIcon = attachment
@@ -138,12 +139,12 @@ export default function Contact() {
     : null;
 
   return (
-    <div className="min-h-screen pt-28 pb-20 px-6">
-      <div className="max-w-5xl mx-auto">
+    <div className="academic-page">
+      <div className="mx-auto">
 
         {/* Header */}
         <div className="mb-14">
-          <span className="text-xs font-semibold uppercase tracking-widest text-purple-500 mb-2 block">
+          <span className="text-xs font-semibold uppercase tracking-widest text-sky-500 mb-2 block">
             Let's connect
           </span>
           <h1 className="text-4xl md:text-5xl font-bold mb-4">Contact</h1>
@@ -160,10 +161,10 @@ export default function Contact() {
             {contactInfo.map((c, i) => (
               <div key={i}
                 className="flex items-start gap-4 p-4 rounded-2xl border border-gray-200 dark:border-white/10
-                           bg-gray-50/50 dark:bg-white/5 hover:border-purple-500/40
-                           hover:bg-purple-500/5 transition-all duration-200">
-                <div className="w-10 h-10 rounded-xl bg-purple-500/10 flex items-center justify-center
-                                text-purple-500 flex-shrink-0">
+                           bg-gray-50/50 dark:bg-white/5 hover:border-sky-500/40
+                           hover:bg-sky-500/5 transition-all duration-200">
+                <div className="w-10 h-10 rounded-xl bg-sky-500/10 flex items-center justify-center
+                                text-sky-500 flex-shrink-0">
                   {c.icon}
                 </div>
                 <div>
@@ -175,7 +176,7 @@ export default function Contact() {
                       target={c.href.startsWith("http") ? "_blank" : undefined}
                       rel="noopener noreferrer"
                       className="text-sm font-medium text-gray-800 dark:text-gray-200
-                                 hover:text-purple-500 dark:hover:text-purple-400 transition-colors break-all">
+                                 hover:text-sky-500 dark:hover:text-sky-400 transition-colors break-all">
                       {c.value}
                     </a>
                   ) : (
@@ -187,13 +188,13 @@ export default function Contact() {
 
             <div className="p-4 rounded-2xl border border-gray-200 dark:border-white/10 bg-gray-50/50 dark:bg-white/5">
               <p className="text-xs font-semibold uppercase tracking-widest text-gray-400 mb-3">
-                Research Profiles
+                Research links
               </p>
               <div className="flex flex-col gap-2">
                 {researchProfiles.map((p) => (
                   <a key={p.label} href={p.href} target="_blank" rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 text-sm text-gray-600 dark:text-gray-400
-                               hover:text-purple-500 transition-colors">
+                               hover:text-sky-500 transition-colors">
                     {p.label}
                     <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M7 17L17 7M17 7H7M17 7v10"/>
@@ -211,7 +212,7 @@ export default function Contact() {
                 w-4 h-4
                 rounded-full
                 bg-gray-400/40 dark:bg-gray-500/40
-                hover:bg-purple-500
+                hover:bg-sky-500
                 hover:scale-110
                 transition-all duration-300
                 z-50
@@ -289,7 +290,7 @@ export default function Contact() {
                       onClick={() => fileInputRef.current?.click()}
                       className="flex items-center gap-2.5 px-4 py-2 rounded-xl cursor-pointer
                                  border border-dashed border-gray-200 dark:border-white/10
-                                 hover:border-purple-500/50 hover:bg-purple-500/5
+                                 hover:border-sky-500/50 hover:bg-sky-500/5
                                  transition-all duration-200 group"
                     >
                       <input
@@ -299,19 +300,19 @@ export default function Contact() {
                         accept=".jpg,.jpeg,.png,.gif,.webp,.pdf,.doc,.docx,.txt,.zip"
                         className="sr-only"
                       />
-                      <svg className="w-4 h-4 text-gray-400 group-hover:text-purple-400 flex-shrink-0 transition-colors"
+                      <svg className="w-4 h-4 text-gray-400 group-hover:text-sky-400 flex-shrink-0 transition-colors"
                         fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5}
                           d="M15.172 7l-6.586 6.586a2 2 0 102.828 2.828l6.414-6.586a4 4 0 00-5.656-5.656l-6.415 6.585a6 6 0 108.486 8.486L20.5 13"/>
                       </svg>
                       <span className="text-sm text-gray-400 dark:text-gray-500 truncate">
-                        <span className="text-purple-500 font-medium">Click to attach</span>
+                        <span className="text-sky-500 font-medium">Click to attach</span>
                         {" "}or drag and drop · Images, PDF, Word, TXT, ZIP
                       </span>
                     </div>
                   ) : (
                     <div className="flex items-center gap-3 px-4 py-2 rounded-xl
-                                    border border-purple-500/30 bg-purple-500/5">
+                                    border border-sky-500/30 bg-sky-500/5">
                       <span className="text-base flex-shrink-0">{fileIcon}</span>
                       <div className="flex-1 min-w-0">
                         <p className="text-sm font-medium text-gray-800 dark:text-gray-200 truncate">
@@ -348,7 +349,7 @@ export default function Contact() {
                       onChange={handleChange} className="sr-only peer"
                     />
                     <div className="w-5 h-5 rounded border-2 border-gray-300 dark:border-white/20
-                                    peer-checked:bg-purple-600 peer-checked:border-purple-600
+                                    peer-checked:bg-sky-600 peer-checked:border-sky-600
                                     transition-all duration-200 flex items-center justify-center">
                       {form.anonymous && (
                         <svg className="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -358,7 +359,7 @@ export default function Contact() {
                     </div>
                   </div>
                   <div>
-                    <p className="text-sm font-medium text-gray-700 dark:text-gray-300 group-hover:text-purple-500 transition-colors">
+                    <p className="text-sm font-medium text-gray-700 dark:text-gray-300 group-hover:text-sky-500 transition-colors">
                       Send anonymously
                     </p>
                     <p className="text-xs text-gray-400 dark:text-gray-500 mt-0.5">
@@ -387,9 +388,9 @@ export default function Contact() {
                   type="submit"
                   disabled={status === "sending" || !!fileError}
                   className="inline-flex items-center justify-center gap-2.5 px-6 py-3 rounded-full
-                             bg-purple-600 hover:bg-purple-700 disabled:opacity-60
+                             bg-sky-600 hover:bg-sky-700 disabled:opacity-60
                              text-white font-medium transition-all duration-200
-                             shadow-lg shadow-purple-500/25 hover:shadow-purple-500/40
+                             shadow-lg shadow-sky-500/25 hover:shadow-sky-500/40
                              hover:-translate-y-0.5 disabled:hover:translate-y-0"
                 >
                   {status === "sending" ? (

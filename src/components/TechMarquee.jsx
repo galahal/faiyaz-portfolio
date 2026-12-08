@@ -12,9 +12,9 @@ export default function TechMarquee() {
       <div className="relative">
         {/* Fade edges */}
         <div className="pointer-events-none absolute left-0 top-0 h-full w-24 z-10
-                        bg-gradient-to-r from-white dark:from-black to-transparent" />
+                        bg-gradient-to-r from-white dark:from-slate-950 to-transparent" />
         <div className="pointer-events-none absolute right-0 top-0 h-full w-24 z-10
-                        bg-gradient-to-l from-white dark:from-black to-transparent" />
+                        bg-gradient-to-l from-white dark:from-slate-950 to-transparent" />
 
         <div className="flex gap-4 animate-marquee">
           {marqueeItems.map((skill, i) => (
@@ -23,7 +23,7 @@ export default function TechMarquee() {
               className="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-full flex-shrink-0
                          border border-gray-200 dark:border-white/10
                          bg-gray-50 dark:bg-white/5
-                         hover:border-purple-500/50 hover:bg-purple-500/5
+                         hover:border-sky-500/50 hover:bg-sky-500/5
                          transition-all duration-200 cursor-default"
             >
               <img

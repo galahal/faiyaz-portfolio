@@ -30,7 +30,7 @@ export default function Navbar({dark,setDark}) {
   return <header className="island">
     <NavLink className="signature" to="/" onClick={()=>toggle(false)}>Faiyaz<span>.</span></NavLink>
     <nav id="destinations" className={open?"expanded":""}>
-      {Object.entries({"/":"Home","/about":"About","/blogs":"Research","/projects":"Projects","/notes":"Field notes","/contact":"Contact"}).map(([url,label])=>
+      {Object.entries({"/":"Home","/research":"Research","/projects":"Projects","/notes":"Field notes","/contact":"Contact"}).map(([url,label])=>
         <NavLink key={url} to={url} onClick={()=>toggle(false)}>{label}</NavLink>)}
     </nav>
     <a className="cv" data-tip="Open CV" target="_blank" rel="noopener noreferrer" href="/Faiyaz_Morshed_Khan_CV.pdf">CV ↗</a>
@@ -44,5 +44,6 @@ export default function Navbar({dark,setDark}) {
     <button className="menu" data-tip={open?"Close menu":"Open menu"} aria-label="Navigation menu" aria-expanded={open} aria-controls="destinations" onClick={()=>toggle(!open)}>{open?"×":"☰"}</button>
   </header>
 }
+
 
 

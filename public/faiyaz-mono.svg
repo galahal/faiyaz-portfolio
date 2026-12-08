@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>Faiyaz</title>
+
+  <rect x=".5" y=".5" width="31" height="31" rx="9" fill="#080808" stroke="#888"/>
+  <path fill="#fff" d="M5 11 10 5h15l-5 6z"/>
+  <path fill="#fff" d="M5 20l5-6h11l-4.5 5.5H13L6 28l2-8z"/>
+  <path fill="#fff" d="M24 16q.8 5.2 6 6-5.2.8-6 6-.8-5.2-6-6 5.2-.8 6-6"/>
+</svg>
+

@@ -1,3 +1,4 @@
+import { Publication } from "./Research";
 import { useState } from "react";
 
 const email = "faiyaz.mkhan.research@gmail.com";
@@ -25,40 +26,27 @@ function EmailRow() {
 import { Link } from "react-router-dom";
 
 
-const photos = [
-  [3,"Our paper on the conference screen","Our study began with a question about public services in Bangladesh. When a payment fails, how do you know whether it’s safe to try again? Our interviews showed why people often turn to someone they trust."],
-  [1,"Together at the CHI sign","A group portrait in the conference hall, with the three bright letters that appear throughout my Barcelona album."],
-  [0,"My turn at the sign","A solo photograph from the same spot, with the bustle of the conference in the background."],
-  [4,"A group selfie in Barcelona","Away from the presentation room, a different record of the trip and the people who shared it."],
-  [2,"A view from the stands","One last frame from outside the conference. In a Barça shirt, looking out over the pitch in Barcelona."]
-];
-const src = id => '/images/barcelona-26/'+id+'.webp';
-
-export function Notes(){
-  return <article className="paper journal">
-    <small>Field notes · April 2026</small><h1>Barcelona, between sessions</h1>
-    <p>Five photographs from my trip to Spain for ACM CHI 2026, where our team’s work on digital public services in Bangladesh was presented.</p>
-    {photos.map(([id,title,caption])=><figure key={id}>
-      <a href={src(id)}><img loading="lazy" src={src(id)} alt={title}/></a>
-      <figcaption><h2>{title}</h2>{caption}</figcaption>
-    </figure>)}
-    <Link to="/blogs">Explore the research →</Link>
-  </article>
-}
-
 export default function Hero(){
   return <div className="paper">
     <section className="intro">
       <img src="/Faiyaz CV Photo.png" alt="Faiyaz Morshed Khan"/>
       <div>
       <h1>Faiyaz Morshed Khan</h1>
-      <p>I’m a human–computer interaction (HCI) researcher based in Dhaka, Bangladesh. I study how people use online public services, especially when a confusing form or a failed payment leaves them unsure what to do next.</p>
-      <p>I earned my B.Sc. in Computer Science and Engineering from BRAC University in 2025. For my undergraduate thesis, I studied how people with limited digital literacy navigate government websites in Bangladesh. I used those findings to redesign the passport application process. My collaborators and I published our research at ACM CHI 2026.</p>
+      <p>I’m a human–computer interaction (HCI) researcher based in Dhaka, Bangladesh. I study who can use online public services independently, who relies on assistance, and how the design of those services shapes both experiences.</p>
+      <p>I earned my B.Sc. in Computer Science and Engineering from BRAC University in 2025. For my undergraduate thesis, I studied how people with limited digital literacy navigate government websites in Bangladesh. In <strong>E-Passport Reimagined</strong>, I reorganized the application form to make it easier to enter personal information.</p>
       <p>I also build software, and I like to bring research questions into the interfaces I design. One question that interests me is how AI can explain an unfamiliar task in language that makes sense to the person doing it.</p>
       <div className="refs">
         <a href="/Faiyaz_Morshed_Khan_CV.pdf" download>
           <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>
           Download CV
+        </a>
+        <a href="https://scholar.google.com/citations?user=KzDyD5kAAAAJ&hl=en&oi=ao" aria-label="Google Scholar" target="_blank" rel="noopener noreferrer">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M1 8 10 1h12v2h-2v9l-1 2-1-2V3h-5l3 5H1Z"/>
+            <g fill="none" stroke="currentColor" strokeWidth="1.6"><ellipse cx="10" cy="10" rx="4" ry="4.5" transform="rotate(-25 10 10)"/><path d="M12 14q-2 1.5 1 3.3c6 4.5-2 6.8-6 5-4-2-1-5.5 5-5.5"/></g></svg>
+        </a>
+        <a href="https://www.researchgate.net/profile/Faiyaz-Khan-6" aria-label="ResearchGate" target="_blank" rel="noopener noreferrer">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><rect x="1" y="1" width="22" height="22" rx="5"/>
+            <g fill="none" stroke="var(--badge-ink,#fff)" strokeWidth="1.7"><path d="M6 19V8h3.5a3 3 0 0 1 0 6H6m4 0 3.5 5"/><path strokeWidth="1.3" d="M19.5 6a3 3 0 1 0 0 4.5V8.3H17"/></g></svg>
         </a>
         <a href="https://orcid.org/0009-0005-8167-043X" aria-label="ORCID">
           <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path fillRule="evenodd" d="M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24M6 8h1.8v10H6zm.9-3.6a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2M10 8h4a5 5 0 0 1 0 10h-4zm1.8 1.6v6.8H14a3.4 3.4 0 0 0 0-6.8z"/></svg>
@@ -71,28 +59,29 @@ export default function Hero(){
         </a>
       </div><EmailRow /></div>
     </section>
-    <section className="entry"><small>Published research<br/>ACM CHI ’26</small><div>
-      <h2><a href="https://doi.org/10.1145/3772318.3791250">The Digital Democracy Paradox: When Usability and Literacy Barriers Undermine Inclusive E-Government</a></h2>
-      <p>Sabbir Bin Abdul Latif, Shreya Biswas, <strong>Faiyaz Morshed Khan</strong> (corresponding author), Susmita Biswas, Mehedi Masud, Anika Priodorshinee Mrittika, and Jannatun Noor.</p>
-      <p><em>Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems, ACM.</em></p>
-      <p>Digital literacy predicted whether people could complete government tasks independently. A failed payment, for example, could leave applicants afraid to try again. Our Literacy-Adaptive Usability Framework (LAUF) describes how public websites can offer assistance while keeping applicants in control.</p>
-      <p>I applied these ideas in <strong>Civix UI</strong>, a library of bilingual components designed for limited bandwidth. I also redesigned the <strong>e-passport application</strong>, changing the order of form fields to make information easier to enter.</p>
-      <a className="paper-link" href="https://doi.org/10.1145/3772318.3791250" target="_blank" rel="noopener noreferrer">Paper <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
-      <Link to="/blogs">Research and thesis →</Link></div></section>
+    <section className="entry updates">
+      <h2>News &amp; updates</h2>
+      <ul>
+        <li><time dateTime="2026-04">Apr 2026</time><span>I attended CHI in Barcelona. <Link to="/notes/barcelona">Conference photos →</Link></span></li>
+        <li><time dateTime="2026-04">Apr 2026</time><span>Our paper <Link to="/research">The Digital Democracy Paradox</Link> appeared in the CHI 2026 proceedings.</span></li>
+        <li><time dateTime="2025-09">Sep 2025</time><span>I completed my B.Sc. in Computer Science and Engineering at <Link to="/notes/graduation">BRAC University</Link>.</span></li>
+      </ul>
+    </section>
+    <Publication />
     <section className="entry">
       <h2>Research interests</h2>
       <div>
-        <p><strong>Digital accessibility.</strong> What makes someone ask for help halfway through an online application? I’m interested in how language, limited bandwidth and confidence with technology shape access to public services in Bangladesh.</p>
+        <p><strong>Digital accessibility.</strong> I’m interested in how language, limited bandwidth and confidence with technology shape access to public services in Bangladesh.</p>
         <p><strong>Human-centered AI.</strong> I’m interested in how large language models can tailor explanations to a person’s needs. In healthcare and well-being, I’m particularly interested in how people judge when to trust an AI-generated answer and when to seek human advice.</p>
       </div>
     </section>
     <section className="entry">
       <h2>Research methods</h2>
       <div>
-        <p>I combine surveys, interviews and heuristic evaluation. In our study of government websites, 293 survey responses helped us examine who could complete tasks independently. Interviews with 28 administrators and intermediaries helped explain why failed payments and fear of irreversible mistakes led people to seek help.</p>
-        <p>I also review interfaces against usability principles and turn the barriers I identify into design changes, from individual form components to complete application flows.</p>
+        <p>Mixed-methods research, heuristic evaluation, usability analysis, interface prototyping and accessible component design.</p>
       </div>
     </section>
 
   </div>
 }
+

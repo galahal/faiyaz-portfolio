@@ -55,27 +55,22 @@ export default function About() {
     ids.map((id) => skills.find((s) => s.id === id)).filter(Boolean);
 
   return (
-    <div className="min-h-screen pt-28 pb-20 px-6">
-      <div className="max-w-5xl mx-auto">
+    <div className="academic-page">
+      <div className="mx-auto">
 
         {/* Header */}
         <div className="mb-16">
-          <span className="text-xs font-semibold uppercase tracking-widest text-purple-500 mb-2 block">
+          <span className="text-xs font-semibold uppercase tracking-widest text-sky-500 mb-2 block">
             Get to know me
           </span>
           <h1 className="text-4xl md:text-5xl font-bold mb-5">About Me</h1>
           <p className="text-gray-500 dark:text-gray-400 max-w-2xl text-lg leading-relaxed">
-            I'm a Full Stack Engineer and HCI Researcher based in Dhaka, Bangladesh.
-            My work sits at the intersection of technology and human experience — I build
-            production-grade software and conduct research on how digital systems can be made more
-            accessible and inclusive.
+            I’m an HCI researcher and software developer in Dhaka, Bangladesh. I earned my B.Sc. in Computer Science and Engineering from BRAC University in 2025.
           </p>
           <p className="text-gray-500 dark:text-gray-400 max-w-2xl text-lg leading-relaxed mt-4">
-            My research focuses on e-government usability and ICT4D — specifically exploring 
-            how literacy and usability barriers prevent citizens from accessing digital public 
-            services. My work has been accepted and published at{" "}
+            I study how people with different levels of digital literacy use public services, both independently and with help. My co-authors and I published our study of four government portals in Bangladesh at{" "}
             <a href="https://chi2026.acm.org/" target="_blank" rel="noopener noreferrer"
-              className="text-purple-500 hover:underline">
+              className="text-sky-500 hover:underline">
               ACM CHI 2026
             </a>{"."}
           </p>
@@ -85,7 +80,7 @@ export default function About() {
         <section className="mb-20">
           <div className="flex flex-col md:flex-row gap-8 md:gap-16">
             <div className="md:w-56 flex-shrink-0">
-              <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-purple-500 mb-2">
+              <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-sky-500 mb-2">
                 ✦ Education
               </span>
               <h2 className="text-2xl font-bold mt-1">My Education</h2>
@@ -118,7 +113,7 @@ export default function About() {
         <section className="mb-20">
           <div className="flex flex-col md:flex-row gap-8 md:gap-16">
             <div className="md:w-56 flex-shrink-0">
-              <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-purple-500 mb-2">
+              <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-sky-500 mb-2">
                 ✦ My Thesis
               </span>
             </div>
@@ -149,11 +144,11 @@ export default function About() {
                       <div
                         className="thesis-fallback hidden w-full aspect-[3/4]
                                   flex-col items-center justify-center gap-2
-                                  bg-gradient-to-br from-purple-500/10 to-violet-600/10"
+                                  bg-gradient-to-br from-sky-500/10 to-sky-600/10"
                       >
                         <span className="text-5xl">🎓</span>
                         <span className="text-xs text-gray-400">
-                          Add photo at public/images/thesis-photo.jpg
+                          Undergraduate thesis · BRAC University
                         </span>
                       </div>
                     </div>
@@ -170,35 +165,20 @@ export default function About() {
                     Impact on Users with Limited Digital Literacy
                   </h3>
                   <p className="text-sm text-gray-500 dark:text-gray-400 leading-relaxed mb-4">
-                    Conducted comprehensive mixed-methods research on Bangladesh's e-government platforms
-                    and developed standardized design solutions to improve digital accessibility and
-                    usability for citizens with limited technical skills.
+                    I studied how navigation, form design and error messages affect people with limited digital literacy.
                   </p>
                   <ul className="flex flex-col gap-2 mb-5">
                     {[
                       "Evaluated government websites, identifying UX issues and recommending design improvements.",
-                      <>Built <span className="text-purple-500 font-medium">Civix UI</span>, a standardized, accessible component library for e-government platforms.</>,
-                      "Built prototypes like E-Passport Redesigned with optimized user flows and better form handling.",
+                      "Prototyped a revised e-passport application with a different sequence of form fields.",
                     ].map((item, i) => (
                       <li key={i} className="flex gap-2 text-sm text-gray-500 dark:text-gray-400">
-                        <span className="text-purple-500 flex-shrink-0 mt-0.5">•</span>
+                        <span className="text-sky-500 flex-shrink-0 mt-0.5">•</span>
                         <span>{item}</span>
                       </li>
                     ))}
                   </ul>
                   <div className="flex flex-wrap gap-3">
-                    {/* CIVIX UI */}
-                    <a
-                      href="https://civix-ui.vercel.app/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 px-4 py-2 rounded-full
-                                bg-purple-600 hover:bg-purple-700 text-white text-sm font-medium
-                                transition-all duration-200 shadow-md shadow-purple-500/25"
-                    >
-                      🖥 View Civix UI
-                    </a>
-
                     {/* E-Passport Reimagined */}
                     <a
                       href="https://epassport-reimagined.vercel.app/register"
@@ -207,7 +187,7 @@ export default function About() {
                       className="inline-flex items-center gap-2 px-4 py-2 rounded-full
                                 border border-gray-300 dark:border-white/20
                                 text-gray-700 dark:text-gray-300 text-sm font-medium
-                                hover:border-purple-500 hover:text-purple-500 transition-all duration-200"
+                                hover:border-sky-500 hover:text-sky-500 transition-all duration-200"
                     >
                       E-Passport Reimagined
                       <svg
@@ -235,31 +215,30 @@ export default function About() {
         <section className="mb-20">
           <div className="flex flex-col md:flex-row gap-8 md:gap-16">
             <div className="md:w-56 flex-shrink-0">
-              <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-purple-500 mb-2">
+              <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-sky-500 mb-2">
                 ✦ Publication
               </span>
             </div>
             <div className="flex-1">
               <a href="https://doi.org/10.1145/3772318.3791250" target="_blank" rel="noopener noreferrer"
-                className="group block p-6 rounded-2xl border border-purple-500/30 bg-purple-500/5
-                           hover:border-purple-500/60 hover:bg-purple-500/10 transition-all duration-200">
+                className="group block p-6 rounded-2xl border border-sky-500/30 bg-sky-500/5
+                           hover:border-sky-500/60 hover:bg-sky-500/10 transition-all duration-200">
                 <div className="flex flex-wrap items-center gap-2 mb-3">
-                  <span className="text-xs font-bold uppercase tracking-widest text-purple-400
-                                   border border-purple-500/30 px-2.5 py-0.5 rounded-full">ACM CHI 2026</span>
+                  <span className="text-xs font-bold uppercase tracking-widest text-sky-400
+                                   border border-sky-500/30 px-2.5 py-0.5 rounded-full">ACM CHI 2026</span>
                   <span className="text-xs px-2.5 py-0.5 rounded-full bg-green-500/10 text-green-500 border border-green-500/30">
-                    Accepted & Published
+                    Published
                   </span>
-                  <span className="text-xs text-gray-400 ml-auto">Sep 2025 – Apr 2026</span>
+                  <span className="text-xs text-gray-400 ml-auto">Barcelona · April 2026</span>
                 </div>
                 <h3 className="font-bold text-gray-900 dark:text-white mb-2 leading-snug
-                               group-hover:text-purple-500 transition-colors">
+                               group-hover:text-sky-500 transition-colors">
                   The Digital Democracy Paradox: When Usability and Literacy Barriers Undermine Inclusive E-Government
                 </h3>
                 <p className="text-sm text-gray-500 dark:text-gray-400 mb-3 leading-relaxed">
-                  An extended publication-ready version of my thesis with refined framing, clearer methods,
-                  and strengthened contributions using the LAUF framework. Includes Civix UI and OSDSC design enhancements.
+                  We examined how digital literacy, unreliable infrastructure and reliance on intermediaries shape access to public services. We introduced the Literacy-Adaptive Usability Framework, illustrated it with the Civix UI prototype and proposed a model for accountable assistance.
                 </p>
-                <span className="inline-flex items-center gap-1 text-sm font-semibold text-purple-500">
+                <span className="inline-flex items-center gap-1 text-sm font-semibold text-sky-500">
                   Read on ACM Digital Library
                   <svg className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"
                     fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -275,7 +254,7 @@ export default function About() {
         <section className="mb-20">
           <div className="flex flex-col md:flex-row gap-8 md:gap-16">
             <div className="md:w-56 flex-shrink-0">
-              <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-purple-500 mb-2">
+              <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-sky-500 mb-2">
                 ✦ Skills
               </span>
               <h2 className="text-2xl font-bold mt-1">Technical Stack</h2>
@@ -293,7 +272,7 @@ export default function About() {
                         className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full
                                    border border-gray-200 dark:border-white/10
                                    bg-gray-50 dark:bg-white/5
-                                   hover:border-purple-500/40 hover:bg-purple-500/5
+                                   hover:border-sky-500/40 hover:bg-sky-500/5
                                    transition-all duration-150 cursor-default">
                         <img src={skill.image} alt={skill.name}
                           className="w-4 h-4 object-contain"
@@ -312,7 +291,7 @@ export default function About() {
         <section className="mb-20">
           <div className="flex flex-col md:flex-row gap-8 md:gap-16">
             <div className="md:w-56 flex-shrink-0">
-              <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-purple-500 mb-2">
+              <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-sky-500 mb-2">
                 ✦ Languages
               </span>
             </div>
@@ -324,7 +303,7 @@ export default function About() {
                     <span className="text-gray-500 dark:text-gray-400">{level}</span>
                   </div>
                   <div className="h-1.5 rounded-full bg-gray-200 dark:bg-white/10 overflow-hidden">
-                    <div className="h-full rounded-full bg-gradient-to-r from-purple-500 to-violet-500"
+                    <div className="h-full rounded-full bg-gradient-to-r from-sky-500 to-sky-500"
                       style={{ width: `${pct}%` }} />
                   </div>
                 </div>
@@ -337,7 +316,7 @@ export default function About() {
         {/* <section className="mb-16">
           <div className="flex flex-col md:flex-row gap-8 md:gap-16">
             <div className="md:w-56 flex-shrink-0">
-              <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-purple-500 mb-2">
+              <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-sky-500 mb-2">
                 ✦ References
               </span>
             </div>
@@ -345,14 +324,14 @@ export default function About() {
               {references.map((r, i) => (
                 <div key={i}
                   className="p-5 rounded-2xl border border-gray-200 dark:border-white/10
-                             bg-gray-50/50 dark:bg-white/5 hover:border-purple-500/40
-                             hover:bg-purple-500/5 transition-all duration-200">
+                             bg-gray-50/50 dark:bg-white/5 hover:border-sky-500/40
+                             hover:bg-sky-500/5 transition-all duration-200">
                   <h3 className="font-semibold text-gray-900 dark:text-white">{r.name}</h3>
-                  <p className="text-xs text-purple-500 mt-0.5 font-medium">{r.title}</p>
+                  <p className="text-xs text-sky-500 mt-0.5 font-medium">{r.title}</p>
                   <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">{r.dept}</p>
                   <p className="text-xs text-gray-500 dark:text-gray-400">{r.institution}</p>
                   <a href={`mailto:${r.email}`}
-                    className="inline-flex items-center gap-1 text-xs text-purple-500 hover:underline mt-2 break-all">
+                    className="inline-flex items-center gap-1 text-xs text-sky-500 hover:underline mt-2 break-all">
                     {r.email}
                   </a>
                 </div>
@@ -365,9 +344,9 @@ export default function About() {
         <div className="flex justify-center pt-4">
           <a href="/Faiyaz_Morshed_Khan_CV.pdf" download="Faiyaz_Morshed_Khan_CV.pdf"
             className="inline-flex items-center gap-2.5 px-8 py-3.5 rounded-full
-                       bg-purple-600 hover:bg-purple-700 text-white font-medium
-                       transition-all duration-200 shadow-lg shadow-purple-500/25
-                       hover:shadow-purple-500/40 hover:-translate-y-0.5">
+                       bg-sky-600 hover:bg-sky-700 text-white font-medium
+                       transition-all duration-200 shadow-lg shadow-sky-500/25
+                       hover:shadow-sky-500/40 hover:-translate-y-0.5">
             <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2}
                 d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3"/>
@@ -380,3 +359,4 @@ export default function About() {
     </div>
   );
 }
+
